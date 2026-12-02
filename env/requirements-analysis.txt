@@ -1,0 +1,13 @@
+# Analysis environment (Stages 03-06 statistics, checkpoints, figures). Tested in a fresh venv (see docs/REPRODUCIBILITY_TEST_REPORT.md).
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.0
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.14.1
+matplotlib==3.11.2
+statsmodels==0.15.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+pillow==12.3.0

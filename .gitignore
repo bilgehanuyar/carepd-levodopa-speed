@@ -1,0 +1,13 @@
+# never commit CARE-PD data or derived per-walk / per-participant files
+data/
+out*/
+*.pkl
+*.npz
+*.parquet
+*.pt
+*.pth*
+PRIVATE*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/

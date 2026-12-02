@@ -1,0 +1,6 @@
+57176924f79106f64dcafd64d4a1df6d  shen_codabench/mocha/assets/J_regressor_h36m_correct.npy
+ba06f66429ce17ae2e6bc89ba34d22b7  shen_codabench/mocha/assets/README.md
+277b3fddf96d54840d1223faedfcdff7  shen_codabench/mocha/assets/extract_smpl_npz.py
+2c0d06b6a60610f080661c46c6f5f231  shen_codabench/mocha/assets/motionagformer-s-h36m.pth.tr
+45a16cf74f20c1d5e2ff4d6b3e402ba7  shen_codabench/mocha/assets/smpl_neutral_clean.npz
+2c0d06b6a60610f080661c46c6f5f231  CARE-PD/assets/Pretrained_checkpoints/motionagformer/motionagformer-s-h36m.pth.tr
